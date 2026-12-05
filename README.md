@@ -17,6 +17,7 @@
 - [JobAssist](https://github.com/HimaSagarB/JobAssist)
 - [Waste Classification](https://github.com/HimaSagarB/NNDL_Waste-Classification)
 - [AI Assisted Syntax Error Detection and Correction Comipler for C](https://github.com/HimaSagarB/AI-Assisted-Syntax-Error-Detection-and-Correction-Comipler-for-C)
+- [MediCrosstalk](https://github.com/HimaSagarB/MediCrosstalk)
 - [saucedemo qa](https://github.com/HimaSagarB/saucedemo-qa)
 - [EmoSense](https://github.com/HimaSagarB/EmoSense)
 
