@@ -16,6 +16,7 @@
 - [Smart Product Advisor](https://github.com/HimaSagarB/AI_ProductsReccomendation)
 - [JobAssist](https://github.com/HimaSagarB/JobAssist)
 - [Waste Classification](https://github.com/HimaSagarB/NNDL_Waste-Classification)
+- [PaySentinel](https://github.com/HimaSagarB/PaySentinel)
 - [AI Assisted Syntax Error Detection and Correction Comipler for C](https://github.com/HimaSagarB/AI-Assisted-Syntax-Error-Detection-and-Correction-Comipler-for-C)
 - [MediCrosstalk](https://github.com/HimaSagarB/MediCrosstalk)
 - [saucedemo qa](https://github.com/HimaSagarB/saucedemo-qa)
